@@ -228,3 +228,23 @@
   .scoreboard-table-head h3{font-size:17px}
   .updated-label{font-size:7px;letter-spacing:.04em;white-space:nowrap}
 }
+
+/* Make schedule times and venues easier to scan. */
+.schedule-time{font-size:13px}
+.schedule-venue{font-size:16px}
+@media(min-width:901px){.schedule-content{grid-template-columns:minmax(0,1fr) 210px 240px}}
+@media(min-width:681px) and (max-width:900px){.schedule-content{grid-template-columns:minmax(0,1fr) 200px 220px}}
+@media(max-width:680px){
+  .schedule-content{grid-template-columns:minmax(0,1fr) auto;gap:4px 8px}
+  .schedule-time{font-size:12px;line-height:1.35}
+  .schedule-venue{font-size:15px;line-height:1.4;margin-top:0;padding-left:0}
+}
+
+/* Improve readability of the office-bearer roster. */
+.office-group .office-roster-list small{font-size:13px;line-height:1.4}
+.office-group .office-roster-list span{font-size:15px;line-height:1.35;font-weight:400}
+
+/* Let Patrons and Guidance card backgrounds fit their text naturally. */
+.people-group:not(.office-group) .people-card-grid{align-items:start}
+.people-group:not(.office-group) .people-person-card{height:auto;min-height:0}
+.office-group .office-roster-list>div:nth-child(8),.office-group .office-roster-list>div:nth-child(13){grid-column:1}
