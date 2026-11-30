@@ -1,0 +1,12 @@
+{
+  "name": "physica-26-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Physica ’26 website and leaderboard service",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node local-server.cjs"
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>Leaderboard Admin · Physica ’26</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <a class="brand" href="index.html" aria-label="Physica 26 home"><img class="brand-logo" src="assets/lpa-logo.png" alt=""><span>LOYOLA PHYSICS ASSOCIATION<br><small>PHYSICA ’26</small></span></a>
+    <a class="admin-back" href="index.html#scoreboard">Back to scoreboard <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="admin-main">
+    <section class="admin-card" aria-labelledby="admin-title">
+      <div class="admin-heading"><span class="eyebrow">RESTRICTED ACCESS · PHYSICA ’26</span><h1 id="admin-title">Leaderboard<br><em>admin.</em></h1><p>Sign in with your assigned admin account to update shared college scores.</p></div>
+      <p class="admin-status" id="admin-status" role="status" aria-live="polite">Checking admin connection…</p>
+      <form id="login-form" class="admin-login-form">
+        <label>Username<input id="admin-username-input" type="text" autocomplete="username" required></label>
+        <label>Password<input id="admin-password-input" type="password" autocomplete="current-password" required></label>
+        <button class="button button-bright admin-submit" id="login-button" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+      </form>
+      <section id="admin-dashboard" class="admin-dashboard" hidden>
+        <div class="admin-session"><span>Signed in as <b id="signed-in-email"></b></span><button class="admin-signout" id="signout-button" type="button">Sign out</button></div>
+        <div class="admin-list-heading"><div><h2>College scores</h2><p>Changes are shared with everyone viewing the public scoreboard.</p></div><button class="add-score" id="add-score" type="button">+ Add college</button></div>
+        <div class="admin-score-list" id="admin-score-list"></div>
+        <div class="admin-save-row"><span id="save-status" role="status" aria-live="polite">No unsaved changes.</span><button class="button button-bright admin-submit" id="save-scores" type="button">Save leaderboard <span aria-hidden="true">↗</span></button></div>
+      </section>
+      <p class="admin-security-note">Use the admin username and password configured by the site owner.</p>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
