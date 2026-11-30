@@ -1,1 +1,0 @@
-const fs=require('node:fs'),jsQR=require('./package/dist/jsQR.js');const n=18,b=fs.readFileSync('work/qr18.rgba'),w=b.readUInt32LE(0),h=b.readUInt32LE(4);const r=jsQR(new Uint8ClampedArray(b.buffer,b.byteOffset+8),w,h,{inversionAttempts:'attemptBoth'});console.log(r?.data||'NO QR')
